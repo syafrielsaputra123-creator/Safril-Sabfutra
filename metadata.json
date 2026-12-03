@@ -1,0 +1,6 @@
+{
+  "name": "Safril Sabfutra — Portofolio MICE",
+  "description": "Website pribadi resmi Safril Sabfutra, mahasiswa MICE (Meeting, Incentive, Conference, & Exhibition) dengan fokus pada perencanaan acara, rute transportasi, dan manajemen logistik.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
